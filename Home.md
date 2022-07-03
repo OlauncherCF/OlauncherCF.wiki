@@ -24,7 +24,7 @@ in `Olauncher/app/src/main/res/` for the translated strings.xml file.
 
 >Tip 2: [here is a list of country codes](https://countrycode.org/) 
 
-- once your translated `strings.xml` file has been created and filled in, click on the "create new file button"
+- once your translated `strings.xml` file has been created and filled in, click on the "create new file" button
 
 - Perform the same operation for the files:    
  * full_description.txt  
@@ -35,7 +35,7 @@ located in `Olauncher/fastlane/metadata/android/en-US`
 
 - Create a folder named like `en-US` **but using your country code**  in `Olauncher/fastlane/metadata/android/` for translated description files, like for the strings.xml file...it's almost done ;-)
 
-- these three files (translated) create in the correct folders, you can perform a PR: 
+- With these three translated files in place, you can create the pull request
 ![Screenshot_20220703-123644__01](https://user-images.githubusercontent.com/36798218/177035871-eefbea8d-a40f-47a3-8dd3-440c06bef670.jpg)
 
 And There you go! all you have to do is wait for the developer to merge your additions...
@@ -50,7 +50,7 @@ If you are not familiar with pull requests, you can just open an issue and post 
 . [full_description.txt](https://github.com/jooooscha/Olauncher/blob/main/fastlane/metadata/android/en-US/full_description.txt)  
 . [short_description.txt](https://github.com/jooooscha/Olauncher/blob/main/fastlane/metadata/android/en-US/short_description.txt)
 
-- Carry out their translations.
+- Translate all texts between the `<string>` and `</string>` tags.
 
 - Open an [issue](https://github.com/jooooscha/Olauncher/issues/new) with the title: Translation in your-language
 
