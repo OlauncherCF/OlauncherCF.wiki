@@ -2,12 +2,13 @@
 
 ## Help by translating the app to your language
 
-Here is a quick guide for translators who want to help Olauncher CF, here are the possible methods:
+Here is a quick guide for translators who want to help Olauncher CF, here are some of the possible methods:
 
+### Open a pull request
 
-### By creating a Fork
+This is the preferred way.
 
-- Forked the repository
+- Forke the repository
 ![Screenshot_20220703-115618](https://user-images.githubusercontent.com/36798218/177034579-c26b46f4-79ae-486f-9283-7065e688f7f8.jpg)
 
 
@@ -19,7 +20,8 @@ Here is a quick guide for translators who want to help Olauncher CF, here are th
 in `Olauncher/app/src/main/res/` for the translated strings.xml file.
 ![Screenshot_20220703-120840__01](https://user-images.githubusercontent.com/36798218/177035327-1b066f77-7047-4f98-926e-0881e0c6632b.jpg)
 
->tip: to create a file subdirectory, simply add a slash (/) after the folder name to enter the folder and be able to create the files there
+>Tip 1: to create a file subdirectory, simply add a slash (/) after the folder name to enter the folder and be able to create the files there
+
 >Tip 2: [here is a list of country codes](https://countrycode.org/) 
 
 - once your translated `strings.xml` file has been created and filled in, click on the "create new file button"
@@ -39,7 +41,9 @@ located in `Olauncher/fastlane/metadata/android/en-US`
 And There you go! all you have to do is wait for the developer to merge your additions...
 
 
-### "In simple sharing"
+### Open an issue
+
+If you are not familiar with pull requests, you can just open an issue and post your translation there
 
 - simply download the latest version of these files:  
 . [strings.xml](https://github.com/jooooscha/Olauncher/blob/main/app/src/main/res/values/strings.xml)  
