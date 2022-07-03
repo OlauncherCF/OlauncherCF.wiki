@@ -48,7 +48,7 @@ And There you go! all you have to do is wait for the developer to merge your add
 
 - Carry out their translations.
 
-- Open an issue with the title: Translation in your-language
+- Open an [issue](https://github.com/jooooscha/Olauncher/issues/new) with the title: Translation in your-language
 
  - Share the three files in the body of the issue.
 
