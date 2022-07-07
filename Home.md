@@ -8,7 +8,7 @@ Here is a quick guide for translators who want to help Olauncher CF, here are so
 
 This is the preferred way.
 
-- Forke the repository
+- Fork the repository
 ![Screenshot_20220703-115618](https://user-images.githubusercontent.com/36798218/177034579-c26b46f4-79ae-486f-9283-7065e688f7f8.jpg)
 
 
@@ -23,6 +23,10 @@ in `Olauncher/app/src/main/res/` for the translated strings.xml file.
 >Tip 1: to create a file subdirectory, simply add a slash (/) after the folder name to enter the folder and be able to create the files there
 
 >Tip 2: [here is a list of country codes](https://countrycode.org/) 
+
+>Tip 3: - Translate all texts between the `<string>` and `</string>` tags.
+
+>Tip 4: Remember to insert a backslash `\` before any apostrophe `'`
 
 - once your translated `strings.xml` file has been created and filled in, click on the "create new file" button
 
@@ -51,6 +55,7 @@ If you are not familiar with pull requests, you can just open an issue and post 
 . [short_description.txt](https://github.com/jooooscha/Olauncher/blob/main/fastlane/metadata/android/en-US/short_description.txt)
 
 - Translate all texts between the `<string>` and `</string>` tags.
+- Remember to insert a backslash `\` before any apostrophe `'`
 
 - Open an [issue](https://github.com/jooooscha/Olauncher/issues/new) with the title: Translation in your-language
 
