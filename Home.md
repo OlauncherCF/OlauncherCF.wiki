@@ -39,11 +39,25 @@ located in `Olauncher/fastlane/metadata/android/en-US`
 
 - Create a folder named like `en-US` **but using your country code**  in `Olauncher/fastlane/metadata/android/` for translated description files, like for the strings.xml file...it's almost done ;-)
 
-- With these three translated files in place, you can create the pull request
+- With these three translated files in place, you can create the pull request, Or, if you want, make a few more small additions
 ![Screenshot_20220703-123644__01](https://user-images.githubusercontent.com/36798218/177035871-eefbea8d-a40f-47a3-8dd3-440c06bef670.jpg)
 
-And There you go! all you have to do is wait for the developer to merge your additions...
 
+If you add a new translation there are some things that need to be added to the code.
+If you know how, here is a checklist of things that need to be done, **This is optional, but facilitates the work of the developer**
+
+In the file Constants.kt - ![EnumClassfile](https://user-images.githubusercontent.com/36798218/179224972-1c8421a2-c489-473b-9697-f06e886273a4.PNG)
+
+- Add the language to the `Language` enum in `app/src/main/java/app/olaunchercf/data/Constants.kt` followed by a comma `,` (Please use the english name here)  
+![EnumClass](https://user-images.githubusercontent.com/36798218/179225026-7d394478-5385-470e-a766-ae934933f546.PNG)
+
+- Add the **native name** of the language to the `string()` method of the `Language` enum. (For example for `German` add `Deutsch`, for `Persian` add `فارسی`)  
+![EnumClass2](https://user-images.githubusercontent.com/36798218/179225063-bce81fa0-23ab-463f-9542-658e3cf4fa8d.PNG)
+
+- Add the country code to the `value()` method of the `Language` enum.  
+![EnumClass3](https://user-images.githubusercontent.com/36798218/179225100-b362fa1c-1c94-4ac8-99bc-941d3bac6955.PNG)
+
+And There you go! all you have to do is wait for the developer to merge your additions...
 
 ### Open an issue
 
