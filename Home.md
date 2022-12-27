@@ -8,6 +8,9 @@ Here is a quick guide for translators who want to help Olauncher CF, here are so
 
 The easiest way to translate OlauncherCF is via [Crowdin](https://crowdin.com/project/olaunchercf)
 
+<details>
+<summary> Old method</summary>
+
 ### Open a pull request
 
 This is the preferred way.
@@ -81,5 +84,6 @@ If you are not familiar with pull requests, you can just open an issue and post 
 
 **The verification and addition of your translation will be done by the developer as soon as possible**
 
+</details>
 
 
