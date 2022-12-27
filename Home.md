@@ -4,6 +4,10 @@
 
 Here is a quick guide for translators who want to help Olauncher CF, here are some of the possible methods:
 
+### Crowdin
+
+The easiest way to translate OlauncherCF is via [Crowdin](https://crowdin.com/project/olaunchercf)
+
 ### Open a pull request
 
 This is the preferred way.
